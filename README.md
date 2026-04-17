@@ -46,8 +46,8 @@ Dự án cung cấp một hệ thống quản lý đơn đặt hàng (Order Mana
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
-cd Research-DDD-Clean-Architecture
+git clone https://github.com/Hyuga31415/Research-DDD-Clean-Architecture-Project.git
+cd Research-DDD-Clean-Architecture-Project
 ```
 
 ### 2. Build Project
